@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Google Advanced Search</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="advanced-header">
+        <a href="index.html" class="logo-link">
+            <span style="color: #4285F4">G</span><span style="color: #EA4335">o</span><span style="color: #FBBC05">o</span><span style="color: #4285F4">g</span><span style="color: #34A853">l</span><span style="color: #EA4335">e</span>
+        </a>
+        <span class="advanced-title">Advanced Search</span>
+    </header>
+
+    <hr>
+
+    <main class="advanced-container">
+        <h2 class="section-heading">Find pages with...</h2>
+        
+        <form action="https://www.google.com/search" method="GET">
+            <div class="form-grid">
+                <label for="all-words">all these words:</label>
+                <input type="text" id="all-words" name="as_q">
+
+                <label for="exact-phrase">this exact word or phrase:</label>
+                <input type="text" id="exact-phrase" name="as_epq">
+
+                <label for="any-words">any of these words:</label>
+                <input type="text" id="any-words" name="as_oq">
+
+                <label for="none-words">none of these words:</label>
+                <input type="text" id="none-words" name="as_eq">
+                
+                <div></div>
+                <div class="submit-wrapper">
+                    <input type="submit" value="Advanced Search" class="btn-advanced-submit">
+                </div>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
